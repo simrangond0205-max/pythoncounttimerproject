@@ -1,0 +1,1 @@
+food = ["chole bathure","mango","apple", print(len(food))]

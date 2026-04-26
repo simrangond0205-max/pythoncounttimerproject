@@ -1,0 +1,4 @@
+# Program to take input from user
+print("A sample program to understand input method in python")
+name = input("Enter your name:")
+print(name)

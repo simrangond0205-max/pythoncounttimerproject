@@ -1,0 +1,7 @@
+programmingList = ["Python","Java","C++","Python"]
+print(type(programmingList))
+
+programmingSet =set(programmingList)
+print(type(programmingSet))
+print(programmingSet)
+print("Divya knows the language", len(programmingSet))
